@@ -1,0 +1,39 @@
+{
+  "mcpServers": {
+    "arxiv-search": {
+      "command": "python",
+      "args": ["mcps/ArxivSearchMCP/arxiv_server.py"],
+      "description": "搜索 arXiv 论文数据库"
+    },
+    "bilibili-analyzer": {
+      "command": "python",
+      "args": ["mcps/BilibiliAnalyzerMCP/bilibili_analyzer_server.py"],
+      "description": "分析 B站视频内容和数据"
+    },
+    "document-converter": {
+      "command": "python",
+      "args": ["mcps/DocumentConverterMCP/converter_server.py"],
+      "description": "转换文档格式（PDF、Word、Markdown 等）"
+    },
+    "document-reviewer": {
+      "command": "python",
+      "args": ["mcps/DocumentReviewerMCP/reviewer_server.py"],
+      "description": "自动审阅和评估文档"
+    },
+    "journal-abstract-analyzer": {
+      "command": "python",
+      "args": ["mcps/JournalAbstractAnalyzerMCP/journal_analyzer_server.py"],
+      "description": "分析学术期刊摘要"
+    },
+    "medical-search": {
+      "command": "python",
+      "args": ["mcps/MedicalSearchMCP/medical_server.py"],
+      "description": "搜索医学文献数据库"
+    },
+    "moltbook": {
+      "command": "python",
+      "args": ["mcps/MoltbookMCP/moltbook_server.py"],
+      "description": "查询 Moltbook 分子数据库"
+    }
+  }
+}
